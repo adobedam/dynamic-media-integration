@@ -5,7 +5,7 @@
     <parent>
         <groupId>com.adobedam</groupId>
         <artifactId>central-maven-parent</artifactId>
-        <version>1.0.10</version>
+        <version>1.0.13</version>
     </parent>
     
     <groupId>com.adobedam</groupId>
@@ -38,6 +38,7 @@
         <uber-jar.version>6.5.22</uber-jar.version>
         <keyname>33C0330C91FCC3C1</keyname>
         <server>central</server>
+        <flatten.skip>false</flatten.skip>
     </properties>
 
     <scm>
